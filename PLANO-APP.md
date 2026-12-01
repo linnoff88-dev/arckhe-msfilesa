@@ -47,7 +47,7 @@ Transformar o MSFilesA em uma aplicacao web completa com:
 ## Estrutura de Pastas (Nova)
 
 ```
-MSFilesA/
+arckhe-msfilesa/
 ├── app/                      # NOVA PASTA - Aplicacao
 │   ├── backend/
 │   │   ├── main.py           # FastAPI principal

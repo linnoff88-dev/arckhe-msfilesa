@@ -41,7 +41,7 @@ Crie um PDF com o contrato
 ## Estrutura do Projeto
 
 ```
-MSFilesA/
+arckhe-msfilesa/
 â”œâ”€â”€ .claude/
 â”‚   â””â”€â”€ skills/          # Skills do Claude (docx, xlsx, pptx, pdf)
 â”œâ”€â”€ assets/              # Imagens e recursos
@@ -67,7 +67,7 @@ MSFilesA/
 
 ## Suporte
 
-Para reportar problemas: https://github.com/linnoff88-dev/MSFilesA/issues
+Para reportar problemas: https://github.com/linnoff88-dev/arckhe-msfilesa/issues
 
 ---
 
