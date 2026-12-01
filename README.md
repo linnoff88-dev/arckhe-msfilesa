@@ -1,3 +1,5 @@
+[![arckhe-msfilesa — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-msfilesa/)
+
 # MSFilesA
 
 Projeto de skills do Claude Code para criacao de documentos (Word, Excel, PowerPoint e PDF).
@@ -41,19 +43,19 @@ Crie um PDF com o contrato
 ## Estrutura do Projeto
 
 ```
-arckhe-msfilesa/
-â”œâ”€â”€ .claude/
-â”‚   â””â”€â”€ skills/          # Skills do Claude (docx, xlsx, pptx, pdf)
-â”œâ”€â”€ assets/              # Imagens e recursos
-â”œâ”€â”€ out/                 # Arquivos gerados
-â”œâ”€â”€ scripts/             # Scripts de geracao
-â”‚   â”œâ”€â”€ generate.docx.py
-â”‚   â”œâ”€â”€ generate.xlsx.js
-â”‚   â”œâ”€â”€ generate.pptx.js
-â”‚   â””â”€â”€ generate.pdf.py
-â”œâ”€â”€ install-windows.bat  # Instalador Windows
-â”œâ”€â”€ install-linux.sh     # Instalador Linux
-â””â”€â”€ package.json
+MSFilesA/
+├── .claude/
+│   └── skills/          # Skills do Claude (docx, xlsx, pptx, pdf)
+├── assets/              # Imagens e recursos
+├── out/                 # Arquivos gerados
+├── scripts/             # Scripts de geracao
+│   ├── generate.docx.py
+│   ├── generate.xlsx.js
+│   ├── generate.pptx.js
+│   └── generate.pdf.py
+├── install-windows.bat  # Instalador Windows
+├── install-linux.sh     # Instalador Linux
+└── package.json
 ```
 
 ## Skills Disponiveis
@@ -67,8 +69,4 @@ arckhe-msfilesa/
 
 ## Suporte
 
-Para reportar problemas: https://github.com/linnoff88-dev/arckhe-msfilesa/issues
-
----
-
-Projeto  - ARCKHÉe
+Para reportar problemas: https://github.com/linnoff88-dev/MSFilesA/issues
