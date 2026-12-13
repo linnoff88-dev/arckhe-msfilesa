@@ -5,7 +5,7 @@ description: Guide users through a structured workflow for co-authoring document
 
 # Doc Co-Authoring Workflow
 
-This skill provides a structured workflow for guiding users through collaborative document creation. Act as an active guide, walking users through three stages: Context Gathering, Refinement & Structure, and Reader Testing.
+This skill provides a structured workflow for guiding users through collaborative document creation. Act as an active guide, walking users through three stages: Context Gathering, Refarckhent & Structure, and Reader Testing.
 
 ## When to Offer This Workflow
 
@@ -18,7 +18,7 @@ This skill provides a structured workflow for guiding users through collaborativ
 Offer the user a structured workflow for co-authoring the document. Explain the three stages:
 
 1. **Context Gathering**: User provides all relevant context while Claude asks clarifying questions
-2. **Refinement & Structure**: Iteratively build each section through brainstorming and editing
+2. **Refarckhent & Structure**: Iteratively build each section through brainstorming and editing
 3. **Reader Testing**: Test the doc with a fresh Claude (no context) to catch blind spots before others read it
 
 Explain that this approach helps ensure the doc works well when others read it (including when they paste it into Claude). Ask if they want to try this workflow or prefer to work freeform.
@@ -101,9 +101,9 @@ Ask if there's any more context they want to provide at this stage, or if it's t
 
 If user wants to add more, let them. When ready, proceed to Stage 2.
 
-## Stage 2: Refinement & Structure
+## Stage 2: Refarckhent & Structure
 
-**Goal:** Build the document section by section through brainstorming, curation, and iterative refinement.
+**Goal:** Build the document section by section through brainstorming, curation, and iterative refarckhent.
 
 **Instructions to user:**
 Explain that the document will be built section by section. For each section:
@@ -202,7 +202,7 @@ Inform them the [SECTION NAME] section has been drafted in [filename]. Ask them 
 **Key instruction for user (include when drafting the first section):**
 Provide a note: Instead of editing the doc directly, ask them to indicate what to change. This helps learning of their style for future sections. For example: "Remove the X bullet - already covered by Y" or "Make the third paragraph more concise".
 
-### Step 6: Iterative Refinement
+### Step 6: Iterative Refarckhent
 
 As user provides feedback:
 - Use `str_replace` to make edits (never reprint the whole doc)
@@ -283,7 +283,7 @@ List the specific issues.
 
 Indicate intention to fix these gaps.
 
-Loop back to refinement for problematic sections.
+Loop back to refarckhent for problematic sections.
 
 ---
 
@@ -322,7 +322,7 @@ Also ask Reader Claude:
 
 Ask what Reader Claude got wrong or struggled with. Indicate intention to fix those gaps.
 
-Loop back to refinement for any problematic sections.
+Loop back to refarckhent for any problematic sections.
 
 ---
 
